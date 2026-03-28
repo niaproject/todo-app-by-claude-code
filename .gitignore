@@ -22,3 +22,6 @@ frontend/dist/
 # Environment
 .env
 .env.local
+
+# Compiled output
+bin/
